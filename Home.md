@@ -12,7 +12,7 @@ To help you navigate the wiki, we've included a table of contents below. This pr
 
 * [Installation Guide](https://github.com/vitabletech/general-js-toolkit/wiki/Installation-Guide)
 * Developer Guides
-  * [Creating a Release Branch and Tag in Git(https://github.com/vitabletech/general-js-toolkit/wiki/Creating-a-Release-Branch-and-Tag-in-Git)
+  * [Creating a Release Branch and Tag in Git](https://github.com/vitabletech/general-js-toolkit/wiki/Creating-a-Release-Branch-and-Tag-in-Git)
   * [Creating a New Release Branch and Tag in GitHub: A Step-by-Step Guide Without Local Checkout](https://github.com/vitabletech/general-js-toolkit/wiki/Creating-a-New-Release-Branch-and-Tag-in-GitHub:-A-Step-by-Step-Guide-Without-Local-Checkout)
 * [User Guide Documentation](https://vitabletech.github.io/general-js-toolkit/)
 * [Frequently Asked Questions](https://github.com/vitabletech/general-js-toolkit/wiki/Frequently-Asked-Questions)
