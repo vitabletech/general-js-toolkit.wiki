@@ -1,6 +1,6 @@
 # Creating a Release Branch and Tag in Git
 
-If you're looking to release a new version of your package or application, it's a good idea to create a release branch and tag to keep track of the changes you make. Here's how to do it in Git:
+When you're ready to release a new version of your package or application, it's essential to create a release branch and tag to keep track of the changes you make. Here's how to do it in Git:
 
 ## Step 1: Checkout the Main Branch
 
@@ -36,15 +36,26 @@ Alternatively, you can cherry-pick specific commits by running:
 
 Once you've applied all the necessary changes, commit your changes with a descriptive message:
     
-    git add . git commit -m "Bump version to 2.0.0" git push origin release-v2.0.0 
+    git add . 
+    git commit -m "Bump version to 2.0.0"
+    git push origin release-v2.0.0 
 
 This pushes your changes to the remote release branch.
+## Step 6: Merge the Release Branch to Main and Create a Release Tag
 
-## Step 6: Create a Release Tag
+Now, it's time to merge the release branch into the main branch by running
+    
+    git checkout main
+    
+    git merge release-v2.0.0 
+
+This merges your release branch into the main branch.
 
 Finally, create a release tag for your new version by running:
     
-    git tag v2.0.0 git push origin v2.0.0 
+    git tag v2.0.0   
+    
+    git push origin v2.0.0 
 
 This creates a new tag called "v2.0.0" and pushes it to the remote repository.
 
