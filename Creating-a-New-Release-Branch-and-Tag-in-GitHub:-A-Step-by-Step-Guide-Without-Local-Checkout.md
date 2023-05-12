@@ -10,6 +10,7 @@ You can create a new release branch and tag in GitHub without checking out the b
 8. Click on the "Draft a new release" button to create a new release.
 9. Enter the tag name (e.g. v2.0.0) and select the release branch (e.g. `release-v2.0.0`) from the dropdown menus.
 10. Add a title and description for your release, and attach any relevant assets such as binaries or documentation.
-11. Once you're done, click on the "Publish release" button to create the new release and tag in GitHub.
+11. Once you're done, click on the "Publish release" button to create the new release and tag it in GitHub.
+12. Now, it's time to merge the release branch into the main branch by you can use the "Create pull request" button to merge release to the master.
 
 That's it! You've successfully created a new release branch and tag in GitHub without checking out the branch locally.
