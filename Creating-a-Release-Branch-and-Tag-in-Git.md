@@ -41,22 +41,20 @@ Once you've applied all the necessary changes, commit your changes with a descri
     git push origin release-v2.0.0 
 
 This pushes your changes to the remote release branch.
-## Step 6: Merge the Release Branch to Main and Create a Release Tag
-
-Now, it's time to merge the release branch into the main branch by running
-    
-    git checkout main
-    
-    git merge release-v2.0.0 
-
-This merges your release branch into the main branch.
-
-Finally, create a release tag for your new version by running:
+## Step 6: Create a Release Tag
+Now, it's time to create a release tag for your new version by running:
     
     git tag v2.0.0   
     
     git push origin v2.0.0 
 
 This creates a new tag called "v2.0.0" and pushes it to the remote repository.
+
+## Step 7: Merge the Release Branch to the Main
+    git checkout main  
+    
+    git merge release-v2.0.0 
+
+This merges your release branch into the main branch.
 
 And that's it! You've successfully created a release branch and tag in Git.
